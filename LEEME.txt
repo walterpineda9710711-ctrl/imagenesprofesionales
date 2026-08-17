@@ -1,0 +1,8 @@
+IMÁGENES PROFESIONALES — SITIO WEB FINAL
+
+1. Abra index.html para iniciar.
+2. El sitio incluye: Inicio, Servicios, Noticias, Sobre nosotros, Invierta, Preguntas frecuentes y Contacto.
+3. El carrito guarda los estudios en el navegador mediante localStorage.
+4. Los precios son estimados y deben confirmarse antes del cobro.
+5. Métodos de pago mostrados: tarjeta de crédito, tarjeta de débito y PayPal.
+6. Para cambiar los enlaces de redes sociales o insertar el video de YouTube, lea INSTRUCTIVO_EDITAR_REDES_Y_VIDEO.md.
